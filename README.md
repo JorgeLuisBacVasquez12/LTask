@@ -1,75 +1,41 @@
-# Nuxt Minimal Starter
+# LTask — Lista de pendientes
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Aplicación sencilla de tareas creada con Nuxt 4 y Vue 3 para practicar componentes reutilizables, reactividad y comunicación mediante eventos.
 
-## Setup
+## Funcionalidades
 
-Make sure to install dependencies:
+- Agregar una tarea con Enter o el botón Agregar.
+- Evitar tareas vacías y recortar espacios al principio y al final.
+- Eliminar tareas de la lista.
+
+La lista se mantiene en memoria durante la sesión; este proyecto no utiliza una base de datos ni guarda las tareas al recargar.
+
+## Estructura
+
+- `pages/index.vue`: página principal y estado de las tareas.
+- `componentes/TaskInput.vue`: formulario de entrada.
+- `componentes/TaskList.vue`: listado de pendientes.
+- `componentes/TaskItem.vue`: vista individual y eliminación.
+
+## Ejecutar localmente
+
+Requisitos: Node.js compatible con la versión de Nuxt del proyecto y npm.
+
+Desde el directorio del repositorio:
 
 ```bash
-# npm
-npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-# npm
+npm ci
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+Abrir [http://localhost:3000](http://localhost:3000).
 
-Build the application for production:
+Para compilar y previsualizar localmente:
 
 ```bash
-# npm
 npm run build
-
-# pnpm
-pnpm build
-
-# yarn
-yarn build
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-# npm
 npm run preview
-
-# pnpm
-pnpm preview
-
-# yarn
-yarn preview
-
-# bun
-bun run preview
 ```
 
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Consulta la [documentación de Nuxt](https://nuxt.com/docs/getting-started/introduction) para conocer más sobre el framework y su [guía de despliegue](https://nuxt.com/docs/getting-started/deployment).
+
